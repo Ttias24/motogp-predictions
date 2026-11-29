@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-11-29T07:31:36.484Z",
+ "updatedAt": "2026-11-29T17:54:55.373Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -12372,6 +12372,454 @@
        "pts": 0,
        "status": "OUTSTND"
       }
+     ],
+     "RAC": [
+      {
+       "pos": 1,
+       "rider": "eec1f7dc-b115-44f6-82aa-73130e5c92cf",
+       "pts": 25,
+       "status": "INSTND"
+      },
+      {
+       "pos": 2,
+       "rider": "23e50438-a657-4fb0-a190-3262b5472f29",
+       "pts": 20,
+       "status": "INSTND"
+      },
+      {
+       "pos": 3,
+       "rider": "ea39a0af-95d3-4a37-81a7-f332efdb9216",
+       "pts": 16,
+       "status": "INSTND"
+      },
+      {
+       "pos": 4,
+       "rider": "e622ec5b-5ccf-457c-a67f-ec028f0ddf6e",
+       "pts": 13,
+       "status": "INSTND"
+      },
+      {
+       "pos": 5,
+       "rider": "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc",
+       "pts": 11,
+       "status": "INSTND"
+      },
+      {
+       "pos": 6,
+       "rider": "244b6f51-ac33-40ee-876d-9401dc9d1346",
+       "pts": 10,
+       "status": "INSTND"
+      },
+      {
+       "pos": 7,
+       "rider": "71052114-5bce-4307-908c-4cc2bd387aac",
+       "pts": 9,
+       "status": "INSTND"
+      },
+      {
+       "pos": 8,
+       "rider": "00db2312-15f2-4333-be5c-4bbff9d17aec",
+       "pts": 8,
+       "status": "INSTND"
+      },
+      {
+       "pos": 9,
+       "rider": "525b1551-f10b-4cfd-9b43-59af6fca654b",
+       "pts": 7,
+       "status": "INSTND"
+      },
+      {
+       "pos": 10,
+       "rider": "f55f9c34-8621-437b-ae04-ae2418720204",
+       "pts": 6,
+       "status": "INSTND"
+      },
+      {
+       "pos": 11,
+       "rider": "b8b255af-e344-4ca7-818b-480c18a11088",
+       "pts": 5,
+       "status": "INSTND"
+      },
+      {
+       "pos": 12,
+       "rider": "e2479f8e-dad8-4191-9a6c-9d4aafa8c3a3",
+       "pts": 4,
+       "status": "INSTND"
+      },
+      {
+       "pos": 13,
+       "rider": "4a439bde-305a-4995-b3e7-783fa99f784a",
+       "pts": 3,
+       "status": "INSTND"
+      },
+      {
+       "pos": 14,
+       "rider": "bf95d959-6a60-44f1-84b5-ded861e62578",
+       "pts": 2,
+       "status": "INSTND"
+      },
+      {
+       "pos": 15,
+       "rider": "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a",
+       "pts": 1,
+       "status": "INSTND"
+      },
+      {
+       "pos": 16,
+       "rider": "4113c5f7-33c5-4246-b05b-3f81f4ddbd8f",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 17,
+       "rider": "ade5ef32-01ea-487c-95ca-491544a668ed",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 18,
+       "rider": "04bf0ce4-5062-44fc-9745-ec85a8d8f8d3",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 19,
+       "rider": "eb7f90b1-9373-4089-b2f5-adbc234a3526",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 20,
+       "rider": "b0c1fea6-2dd5-4e26-8a18-0ac9fe6870e4",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": null,
+       "rider": "92d574d5-d064-4612-bf3e-421d01572512",
+       "pts": 0,
+       "status": "OUTSTND"
+      }
+     ]
+    },
+    "Moto2": {
+     "RAC": [
+      {
+       "pos": 1,
+       "rider": "b6abeabd-e023-4537-b808-92844d2b6bd4",
+       "pts": 25,
+       "status": "INSTND"
+      },
+      {
+       "pos": 2,
+       "rider": "28d22e58-56c2-4c94-97fc-09453bfa089f",
+       "pts": 20,
+       "status": "INSTND"
+      },
+      {
+       "pos": 3,
+       "rider": "96edcb06-aa78-4976-9559-62186821e48e",
+       "pts": 16,
+       "status": "INSTND"
+      },
+      {
+       "pos": 4,
+       "rider": "4023fb10-6a03-420b-a9e1-9926066ab154",
+       "pts": 13,
+       "status": "INSTND"
+      },
+      {
+       "pos": 5,
+       "rider": "8293f58c-2182-4c77-958f-6de9e9dca168",
+       "pts": 11,
+       "status": "INSTND"
+      },
+      {
+       "pos": 6,
+       "rider": "dd56704e-b40e-4202-8af2-a81b7fd6a82d",
+       "pts": 10,
+       "status": "INSTND"
+      },
+      {
+       "pos": 7,
+       "rider": "be57d739-ceff-4bd4-b612-08100cae9990",
+       "pts": 9,
+       "status": "INSTND"
+      },
+      {
+       "pos": 8,
+       "rider": "48af1e5c-5376-43ad-9b26-9a860bef4e1d",
+       "pts": 8,
+       "status": "INSTND"
+      },
+      {
+       "pos": 9,
+       "rider": "31d9d715-4dbc-4d12-8a21-f2daffb62d7f",
+       "pts": 7,
+       "status": "INSTND"
+      },
+      {
+       "pos": 10,
+       "rider": "5c8bbc11-a1aa-4f55-b9dc-f2e8b7c33ceb",
+       "pts": 6,
+       "status": "INSTND"
+      },
+      {
+       "pos": 11,
+       "rider": "57787b04-f675-4877-a72a-b5340a45109a",
+       "pts": 5,
+       "status": "INSTND"
+      },
+      {
+       "pos": 12,
+       "rider": "7f2593e1-d17e-4a83-9890-d9c383b29898",
+       "pts": 4,
+       "status": "INSTND"
+      },
+      {
+       "pos": 13,
+       "rider": "97116ba3-5971-4304-be84-451bdc9a563c",
+       "pts": 3,
+       "status": "INSTND"
+      },
+      {
+       "pos": 14,
+       "rider": "08783adb-15e8-49e4-a6ea-c3ede3d94e7c",
+       "pts": 2,
+       "status": "INSTND"
+      },
+      {
+       "pos": 15,
+       "rider": "12e072c6-c19b-4c35-a9c4-2c7deba15cb0",
+       "pts": 1,
+       "status": "INSTND"
+      },
+      {
+       "pos": 16,
+       "rider": "206c1c78-6d79-4e13-9568-5a90138ece2b",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 17,
+       "rider": "59d0a2fb-df55-46d8-a57f-bf81ca690a5b",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 18,
+       "rider": "ae003ef7-aff4-4903-ab7a-0c40997baa0a",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 19,
+       "rider": "68c041fe-d813-48ae-9876-b451d89924ec",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 20,
+       "rider": "c534aae8-f63b-4f14-8a7e-4c6780c80685",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": null,
+       "rider": "3157c88e-bd94-4851-9fe2-1d7458f65a1e",
+       "pts": 0,
+       "status": "OUTSTND"
+      },
+      {
+       "pos": null,
+       "rider": "8861fef1-5380-4d96-b45d-b5c469c04df2",
+       "pts": 0,
+       "status": "OUTSTND"
+      },
+      {
+       "pos": null,
+       "rider": "88ec0ae1-53e4-48d4-8c60-6b74210d7552",
+       "pts": 0,
+       "status": "NOTFINISHFIRST"
+      },
+      {
+       "pos": null,
+       "rider": "e983f2ed-5bac-4ae7-9b54-3ab5fc357500",
+       "pts": 0,
+       "status": "NOTFINISHFIRST"
+      },
+      {
+       "pos": null,
+       "rider": "6b517083-20d8-40da-9d92-aeb63cdee89d",
+       "pts": 0,
+       "status": "NOTFINISHFIRST"
+      },
+      {
+       "pos": null,
+       "rider": "96d9b2b4-a26b-427f-b76a-6e1294c341c0",
+       "pts": 0,
+       "status": "NOTFINISHFIRST"
+      },
+      {
+       "pos": null,
+       "rider": "845c70b2-fe9b-40b6-a558-692cf5f9e6da",
+       "pts": 0,
+       "status": "NOTFINISHFIRST"
+      },
+      {
+       "pos": null,
+       "rider": "553b174a-1c06-4bed-82b4-efcc035f1a4e",
+       "pts": 0,
+       "status": "DISQUALIFIED"
+      }
+     ]
+    },
+    "Moto3": {
+     "RAC": [
+      {
+       "pos": 1,
+       "rider": "ed2d5631-8fe0-4a21-8449-463657eb7901",
+       "pts": 25,
+       "status": "INSTND"
+      },
+      {
+       "pos": 2,
+       "rider": "992cadcb-08e5-47cf-8b29-cf28d3e941ca",
+       "pts": 20,
+       "status": "INSTND"
+      },
+      {
+       "pos": 3,
+       "rider": "01f85422-d97e-4901-9492-1be9694a4cc2",
+       "pts": 16,
+       "status": "INSTND"
+      },
+      {
+       "pos": 4,
+       "rider": "6052c038-a2a3-4eab-9ee0-79bd5f5be209",
+       "pts": 13,
+       "status": "INSTND"
+      },
+      {
+       "pos": 5,
+       "rider": "a259beac-40f5-4105-acf7-8f7fb3bd9ea0",
+       "pts": 11,
+       "status": "INSTND"
+      },
+      {
+       "pos": 6,
+       "rider": "101ad37a-28d8-4bcc-bf16-dffdd51f1375",
+       "pts": 10,
+       "status": "INSTND"
+      },
+      {
+       "pos": 7,
+       "rider": "587e8e1a-43c4-4372-bde7-34da0b19e0e6",
+       "pts": 9,
+       "status": "INSTND"
+      },
+      {
+       "pos": 8,
+       "rider": "db613c78-69b0-46b4-98aa-20924c32cfba",
+       "pts": 8,
+       "status": "INSTND"
+      },
+      {
+       "pos": 9,
+       "rider": "769510fc-e823-4bf1-8cda-08c1873935e6",
+       "pts": 7,
+       "status": "INSTND"
+      },
+      {
+       "pos": 10,
+       "rider": "15049794-9e9a-45da-a2d5-a52d684914a7",
+       "pts": 6,
+       "status": "INSTND"
+      },
+      {
+       "pos": 11,
+       "rider": "b909706a-1f29-4f38-8a76-40b1fe651d9c",
+       "pts": 5,
+       "status": "INSTND"
+      },
+      {
+       "pos": 12,
+       "rider": "73085df9-f749-42c4-90b6-6d9863c0f6f4",
+       "pts": 4,
+       "status": "INSTND"
+      },
+      {
+       "pos": 13,
+       "rider": "5d81cf1f-1708-47a9-984e-9430afd4a814",
+       "pts": 3,
+       "status": "INSTND"
+      },
+      {
+       "pos": 14,
+       "rider": "fb584b95-a9ed-4d23-8db3-4a946db60fe8",
+       "pts": 2,
+       "status": "INSTND"
+      },
+      {
+       "pos": 15,
+       "rider": "f261e368-80bd-4830-9a2e-1cee3e6b0be4",
+       "pts": 1,
+       "status": "INSTND"
+      },
+      {
+       "pos": 16,
+       "rider": "c1dbeba7-8a56-40fd-ab57-cd6eb37e63f3",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 17,
+       "rider": "11af471d-9074-4d43-8b5e-f33957486f08",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 18,
+       "rider": "d0314e82-c2fc-4e5d-9237-c3b2b65273f2",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 19,
+       "rider": "99fb2930-285a-4300-a251-ccabc60e9af3",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 20,
+       "rider": "8aef18e2-3cb9-4321-ba88-2eeac2b7a7f3",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 21,
+       "rider": "a7d44fd6-d27c-4fea-ac27-85953cd45f86",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": 22,
+       "rider": "821c7e78-24dd-4715-a7b6-966b6da2c4d8",
+       "pts": 0,
+       "status": "INSTND"
+      },
+      {
+       "pos": null,
+       "rider": "3061875e-1a3f-4b9d-a974-603becd903a7",
+       "pts": 0,
+       "status": "OUTSTND"
+      },
+      {
+       "pos": null,
+       "rider": "808ef2f0-0eb5-4940-be83-41834720c890",
+       "pts": 0,
+       "status": "OUTSTND"
+      }
      ]
     }
    }
@@ -16847,37 +17295,37 @@
    {
     "pos": 1,
     "rider": "23e50438-a657-4fb0-a190-3262b5472f29",
-    "pts": 439
+    "pts": 459
    },
    {
     "pos": 2,
     "rider": "e622ec5b-5ccf-457c-a67f-ec028f0ddf6e",
-    "pts": 406
+    "pts": 419
    },
    {
     "pos": 3,
     "rider": "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc",
-    "pts": 405
+    "pts": 416
    },
    {
     "pos": 4,
     "rider": "ea39a0af-95d3-4a37-81a7-f332efdb9216",
-    "pts": 318
+    "pts": 334
    },
    {
     "pos": 5,
     "rider": "244b6f51-ac33-40ee-876d-9401dc9d1346",
-    "pts": 315
+    "pts": 325
    },
    {
     "pos": 6,
     "rider": "525b1551-f10b-4cfd-9b43-59af6fca654b",
-    "pts": 303
+    "pts": 310
    },
    {
     "pos": 7,
     "rider": "eec1f7dc-b115-44f6-82aa-73130e5c92cf",
-    "pts": 283
+    "pts": 308
    },
    {
     "pos": 8,
@@ -16892,12 +17340,12 @@
    {
     "pos": 10,
     "rider": "00db2312-15f2-4333-be5c-4bbff9d17aec",
-    "pts": 159
+    "pts": 167
    },
    {
     "pos": 11,
     "rider": "71052114-5bce-4307-908c-4cc2bd387aac",
-    "pts": 139
+    "pts": 148
    },
    {
     "pos": 12,
@@ -16907,17 +17355,17 @@
    {
     "pos": 13,
     "rider": "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a",
-    "pts": 124
+    "pts": 125
    },
    {
     "pos": 14,
     "rider": "bf95d959-6a60-44f1-84b5-ded861e62578",
-    "pts": 85
+    "pts": 87
    },
    {
     "pos": 15,
     "rider": "e2479f8e-dad8-4191-9a6c-9d4aafa8c3a3",
-    "pts": 78
+    "pts": 82
    },
    {
     "pos": 16,
@@ -16927,17 +17375,17 @@
    {
     "pos": 17,
     "rider": "4a439bde-305a-4995-b3e7-783fa99f784a",
-    "pts": 63
+    "pts": 66
    },
    {
     "pos": 18,
-    "rider": "b0c1fea6-2dd5-4e26-8a18-0ac9fe6870e4",
-    "pts": 34
+    "rider": "f55f9c34-8621-437b-ae04-ae2418720204",
+    "pts": 39
    },
    {
     "pos": 19,
-    "rider": "f55f9c34-8621-437b-ae04-ae2418720204",
-    "pts": 33
+    "rider": "b0c1fea6-2dd5-4e26-8a18-0ac9fe6870e4",
+    "pts": 34
    },
    {
     "pos": 20,
@@ -16962,7 +17410,7 @@
    {
     "pos": 24,
     "rider": "b8b255af-e344-4ca7-818b-480c18a11088",
-    "pts": 6
+    "pts": 11
    },
    {
     "pos": 25,
@@ -17014,12 +17462,12 @@
    {
     "pos": 1,
     "rider": "96edcb06-aa78-4976-9559-62186821e48e",
-    "pts": 286.5
+    "pts": 302.5
    },
    {
     "pos": 2,
     "rider": "28d22e58-56c2-4c94-97fc-09453bfa089f",
-    "pts": 282
+    "pts": 302
    },
    {
     "pos": 3,
@@ -17039,52 +17487,52 @@
    {
     "pos": 6,
     "rider": "b6abeabd-e023-4537-b808-92844d2b6bd4",
-    "pts": 191
+    "pts": 216
    },
    {
     "pos": 7,
     "rider": "48af1e5c-5376-43ad-9b26-9a860bef4e1d",
-    "pts": 162
+    "pts": 170
    },
    {
     "pos": 8,
+    "rider": "dd56704e-b40e-4202-8af2-a81b7fd6a82d",
+    "pts": 156
+   },
+   {
+    "pos": 9,
     "rider": "88ec0ae1-53e4-48d4-8c60-6b74210d7552",
     "pts": 154.5
    },
    {
-    "pos": 9,
-    "rider": "dd56704e-b40e-4202-8af2-a81b7fd6a82d",
-    "pts": 146
-   },
-   {
     "pos": 10,
     "rider": "be57d739-ceff-4bd4-b612-08100cae9990",
-    "pts": 122
+    "pts": 131
    },
    {
     "pos": 11,
     "rider": "08783adb-15e8-49e4-a6ea-c3ede3d94e7c",
-    "pts": 96.5
+    "pts": 98.5
    },
    {
     "pos": 12,
     "rider": "57787b04-f675-4877-a72a-b5340a45109a",
-    "pts": 90
+    "pts": 95
    },
    {
     "pos": 13,
     "rider": "5c8bbc11-a1aa-4f55-b9dc-f2e8b7c33ceb",
-    "pts": 82.5
+    "pts": 88.5
    },
    {
     "pos": 14,
     "rider": "8293f58c-2182-4c77-958f-6de9e9dca168",
-    "pts": 64
+    "pts": 75
    },
    {
     "pos": 15,
     "rider": "31d9d715-4dbc-4d12-8a21-f2daffb62d7f",
-    "pts": 61
+    "pts": 68
    },
    {
     "pos": 16,
@@ -17094,7 +17542,7 @@
    {
     "pos": 17,
     "rider": "7f2593e1-d17e-4a83-9890-d9c383b29898",
-    "pts": 47.5
+    "pts": 51.5
    },
    {
     "pos": 18,
@@ -17104,17 +17552,17 @@
    {
     "pos": 19,
     "rider": "4023fb10-6a03-420b-a9e1-9926066ab154",
-    "pts": 27
+    "pts": 40
    },
    {
     "pos": 20,
-    "rider": "ae003ef7-aff4-4903-ab7a-0c40997baa0a",
-    "pts": 26
+    "rider": "97116ba3-5971-4304-be84-451bdc9a563c",
+    "pts": 27
    },
    {
     "pos": 21,
-    "rider": "97116ba3-5971-4304-be84-451bdc9a563c",
-    "pts": 24
+    "rider": "ae003ef7-aff4-4903-ab7a-0c40997baa0a",
+    "pts": 26
    },
    {
     "pos": 22,
@@ -17123,13 +17571,13 @@
    },
    {
     "pos": 23,
-    "rider": "206c1c78-6d79-4e13-9568-5a90138ece2b",
-    "pts": 20
+    "rider": "12e072c6-c19b-4c35-a9c4-2c7deba15cb0",
+    "pts": 20.5
    },
    {
     "pos": 24,
-    "rider": "12e072c6-c19b-4c35-a9c4-2c7deba15cb0",
-    "pts": 19.5
+    "rider": "206c1c78-6d79-4e13-9568-5a90138ece2b",
+    "pts": 20
    },
    {
     "pos": 25,
@@ -17168,12 +17616,12 @@
    },
    {
     "pos": 32,
-    "rider": "a90f6d5b-cba7-45cd-932e-308514518b80",
+    "rider": "68c041fe-d813-48ae-9876-b451d89924ec",
     "pts": 0
    },
    {
     "pos": 33,
-    "rider": "68c041fe-d813-48ae-9876-b451d89924ec",
+    "rider": "a90f6d5b-cba7-45cd-932e-308514518b80",
     "pts": 0
    },
    {
@@ -17191,57 +17639,57 @@
    {
     "pos": 1,
     "rider": "01f85422-d97e-4901-9492-1be9694a4cc2",
-    "pts": 417
+    "pts": 433
    },
    {
     "pos": 2,
     "rider": "ed2d5631-8fe0-4a21-8449-463657eb7901",
-    "pts": 266
+    "pts": 291
    },
    {
     "pos": 3,
     "rider": "992cadcb-08e5-47cf-8b29-cf28d3e941ca",
-    "pts": 224
+    "pts": 244
    },
    {
     "pos": 4,
     "rider": "6052c038-a2a3-4eab-9ee0-79bd5f5be209",
-    "pts": 217
+    "pts": 230
    },
    {
     "pos": 5,
     "rider": "587e8e1a-43c4-4372-bde7-34da0b19e0e6",
-    "pts": 193
+    "pts": 202
    },
    {
     "pos": 6,
-    "rider": "73085df9-f749-42c4-90b6-6d9863c0f6f4",
-    "pts": 144
+    "rider": "101ad37a-28d8-4bcc-bf16-dffdd51f1375",
+    "pts": 151
    },
    {
     "pos": 7,
-    "rider": "101ad37a-28d8-4bcc-bf16-dffdd51f1375",
-    "pts": 141
+    "rider": "73085df9-f749-42c4-90b6-6d9863c0f6f4",
+    "pts": 148
    },
    {
     "pos": 8,
+    "rider": "5d81cf1f-1708-47a9-984e-9430afd4a814",
+    "pts": 128
+   },
+   {
+    "pos": 9,
     "rider": "c1dbeba7-8a56-40fd-ab57-cd6eb37e63f3",
     "pts": 127
    },
    {
-    "pos": 9,
-    "rider": "5d81cf1f-1708-47a9-984e-9430afd4a814",
-    "pts": 125
-   },
-   {
     "pos": 10,
     "rider": "a259beac-40f5-4105-acf7-8f7fb3bd9ea0",
-    "pts": 113
+    "pts": 124
    },
    {
     "pos": 11,
     "rider": "fb584b95-a9ed-4d23-8db3-4a946db60fe8",
-    "pts": 103
+    "pts": 105
    },
    {
     "pos": 12,
@@ -17250,18 +17698,18 @@
    },
    {
     "pos": 13,
-    "rider": "5b5fb07a-f0b6-4f7f-9533-18cad7f0c8f2",
-    "pts": 85
+    "rider": "769510fc-e823-4bf1-8cda-08c1873935e6",
+    "pts": 91
    },
    {
     "pos": 14,
-    "rider": "769510fc-e823-4bf1-8cda-08c1873935e6",
-    "pts": 84
+    "rider": "15049794-9e9a-45da-a2d5-a52d684914a7",
+    "pts": 89
    },
    {
     "pos": 15,
-    "rider": "15049794-9e9a-45da-a2d5-a52d684914a7",
-    "pts": 83
+    "rider": "5b5fb07a-f0b6-4f7f-9533-18cad7f0c8f2",
+    "pts": 85
    },
    {
     "pos": 16,
@@ -17271,7 +17719,7 @@
    {
     "pos": 17,
     "rider": "b909706a-1f29-4f38-8a76-40b1fe651d9c",
-    "pts": 68
+    "pts": 73
    },
    {
     "pos": 18,
@@ -17280,18 +17728,18 @@
    },
    {
     "pos": 19,
+    "rider": "db613c78-69b0-46b4-98aa-20924c32cfba",
+    "pts": 57
+   },
+   {
+    "pos": 20,
     "rider": "b2570616-5431-4eb3-be49-d79fd4ff86e2",
     "pts": 53
    },
    {
-    "pos": 20,
-    "rider": "db613c78-69b0-46b4-98aa-20924c32cfba",
-    "pts": 49
-   },
-   {
     "pos": 21,
     "rider": "f261e368-80bd-4830-9a2e-1cee3e6b0be4",
-    "pts": 46
+    "pts": 47
    },
    {
     "pos": 22,
