@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-11-29T17:54:55.373Z",
+ "updatedAt": "2026-11-30T00:21:20.756Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -12236,7 +12236,7 @@
    "circuit": "Circuit Ricardo Tormo",
    "dateStart": "2026-11-27",
    "dateEnd": "2026-11-29",
-   "status": "CURRENT",
+   "status": "FINISHED",
    "results": {
     "MotoGP": {
      "SPR": [
