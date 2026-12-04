@@ -1,0 +1,1246 @@
+{
+ "season": 2027,
+ "updatedAt": "2026-12-04T01:09:01.111Z",
+ "source": "https://api.motogp.pulselive.com/motogp/v1/results",
+ "classes": [
+  "MotoGP",
+  "Moto2",
+  "Moto3"
+ ],
+ "rounds": [],
+ "riders": {
+  "MotoGP": {
+   "66b78301-5826-4986-b11e-fa68a7bd77a7": {
+    "name": "Francesco Bagnaia",
+    "number": 63,
+    "country": "IT",
+    "team": "Aprilia Racing",
+    "teamColor": "#5f259f",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8273,
+    "numberArtSrc": "https://photos.motogp.com/riders/2/5/2585fdb8-5fb5-43b6-a12d-ccb5ba31c0a4/number/63_Francesco_Bagnaia.png",
+    "birthDate": "1997-01-14",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 3,
+     "starts": 251,
+     "wins": 41,
+     "podiums": 86,
+     "poles": 35,
+     "fastestLaps": 27,
+     "sprintWins": 14,
+     "debut": 2017,
+     "titlesByClass": {
+      "MotoGP": 2,
+      "Moto2": 1
+     },
+     "winsByClass": {
+      "MotoGP": 31,
+      "Moto2": 8,
+      "Moto3": 2
+     },
+     "startsByClass": {
+      "MotoGP": 146,
+      "Moto2": 36,
+      "Moto3": 69
+     },
+     "podiumsByClass": {
+      "MotoGP": 63,
+      "Moto2": 16,
+      "Moto3": 7
+     },
+     "polesByClass": {
+      "MotoGP": 28,
+      "Moto2": 6,
+      "Moto3": 1
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 22,
+      "Moto2": 3,
+      "Moto3": 2
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/66b78301-5826-4986-b11e-fa68a7bd77a7-63_Francesco_Bagnaia.png"
+   },
+   "e622ec5b-5ccf-457c-a67f-ec028f0ddf6e": {
+    "name": "Marco Bezzecchi",
+    "number": 72,
+    "country": "IT",
+    "team": "Aprilia Racing",
+    "teamColor": "#5f259f",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8688,
+    "numberArtSrc": "https://photos.motogp.com/riders/4/e/4ed5e1ab-96d4-413c-87b2-448bbc27f897/number/72.png",
+    "birthDate": "1998-11-12",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 193,
+     "wins": 19,
+     "podiums": 55,
+     "poles": 20,
+     "fastestLaps": 10,
+     "sprintWins": 6,
+     "debut": 2019,
+     "titlesByClass": {},
+     "winsByClass": {
+      "MotoGP": 13,
+      "Moto2": 3,
+      "Moto3": 3
+     },
+     "startsByClass": {
+      "MotoGP": 101,
+      "Moto2": 52,
+      "Moto3": 40
+     },
+     "podiumsByClass": {
+      "MotoGP": 31,
+      "Moto2": 14,
+      "Moto3": 10
+     },
+     "polesByClass": {
+      "MotoGP": 16,
+      "Moto2": 2,
+      "Moto3": 2
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 9,
+      "Moto2": 1
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/e622ec5b-5ccf-457c-a67f-ec028f0ddf6e-72.png"
+   },
+   "f55f9c34-8621-437b-ae04-ae2418720204": {
+    "name": "Joan Mir",
+    "number": 36,
+    "country": "ES",
+    "team": "BK8 Gresini Racing MotoGP™",
+    "teamColor": "#9baee4",
+    "teamTextColor": "#383838",
+    "legacyId": 8141,
+    "numberArtSrc": "https://photos.motogp.com/riders/c/d/cd78607d-6bfb-49be-bb76-113e4170be56/number/36.png",
+    "birthDate": "1997-09-01",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 2,
+     "starts": 192,
+     "wins": 12,
+     "podiums": 35,
+     "poles": 2,
+     "fastestLaps": 7,
+     "sprintWins": 0,
+     "debut": 2018,
+     "titlesByClass": {
+      "MotoGP": 1,
+      "Moto3": 1
+     },
+     "winsByClass": {
+      "MotoGP": 1,
+      "Moto3": 11
+     },
+     "startsByClass": {
+      "MotoGP": 137,
+      "Moto2": 18,
+      "Moto3": 37
+     },
+     "podiumsByClass": {
+      "MotoGP": 15,
+      "Moto2": 4,
+      "Moto3": 16
+     },
+     "polesByClass": {
+      "Moto3": 2
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 1,
+      "Moto2": 1,
+      "Moto3": 5
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/f55f9c34-8621-437b-ae04-ae2418720204-36.png"
+   },
+   "845c70b2-fe9b-40b6-a558-692cf5f9e6da": {
+    "name": "Daniel Holgado",
+    "number": 96,
+    "country": "ES",
+    "team": "BK8 Gresini Racing MotoGP™",
+    "teamColor": "#9baee4",
+    "teamTextColor": "#383838",
+    "legacyId": 8671,
+    "numberArtSrc": "https://photos.motogp.com/riders/c/a/ca923a83-86a6-4f1b-bbd5-f3682f620b41/number/96_Daniel_Holgado.png",
+    "birthDate": "2005-04-27",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 106,
+     "wins": 8,
+     "podiums": 28,
+     "poles": 9,
+     "fastestLaps": 8,
+     "sprintWins": 0,
+     "debut": 2025,
+     "titlesByClass": {},
+     "winsByClass": {
+      "Moto2": 4,
+      "Moto3": 4
+     },
+     "startsByClass": {
+      "Moto2": 43,
+      "Moto3": 63
+     },
+     "podiumsByClass": {
+      "Moto2": 12,
+      "Moto3": 16
+     },
+     "polesByClass": {
+      "Moto2": 6,
+      "Moto3": 3
+     },
+     "fastestLapsByClass": {
+      "Moto2": 4,
+      "Moto3": 4
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/845c70b2-fe9b-40b6-a558-692cf5f9e6da-96_Daniel_Holgado.png"
+   },
+   "ea39a0af-95d3-4a37-81a7-f332efdb9216": {
+    "name": "Pedro Acosta",
+    "number": 37,
+    "country": "ES",
+    "team": "Ducati Lenovo Team",
+    "teamColor": "#ad0000",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8658,
+    "numberArtSrc": "https://photos.motogp.com/riders/a/6/a6bdb0dc-5ffa-4275-a399-30d22ea7ab85/number/37_Pedro_Acosta.png",
+    "birthDate": "2004-05-25",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 2,
+     "starts": 118,
+     "wins": 17,
+     "podiums": 45,
+     "poles": 7,
+     "fastestLaps": 15,
+     "sprintWins": 2,
+     "debut": 2022,
+     "titlesByClass": {
+      "Moto2": 1,
+      "Moto3": 1
+     },
+     "winsByClass": {
+      "MotoGP": 1,
+      "Moto2": 10,
+      "Moto3": 6
+     },
+     "startsByClass": {
+      "MotoGP": 62,
+      "Moto2": 38,
+      "Moto3": 18
+     },
+     "podiumsByClass": {
+      "MotoGP": 18,
+      "Moto2": 19,
+      "Moto3": 8
+     },
+     "polesByClass": {
+      "MotoGP": 2,
+      "Moto2": 4,
+      "Moto3": 1
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 5,
+      "Moto2": 9,
+      "Moto3": 1
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/ea39a0af-95d3-4a37-81a7-f332efdb9216-37_Pedro_Acosta.png"
+   },
+   "e2479f8e-dad8-4191-9a6c-9d4aafa8c3a3": {
+    "name": "Diogo Moreira",
+    "number": 11,
+    "country": "BR",
+    "team": "Honda HRC Castrol",
+    "teamColor": "#e50000",
+    "teamTextColor": "#ffffff",
+    "legacyId": 10257,
+    "numberArtSrc": null,
+    "birthDate": "2004-04-23",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 1,
+     "starts": 100,
+     "wins": 5,
+     "podiums": 13,
+     "poles": 9,
+     "fastestLaps": 3,
+     "sprintWins": 0,
+     "debut": 2024,
+     "titlesByClass": {
+      "Moto2": 1
+     },
+     "winsByClass": {
+      "Moto2": 4,
+      "Moto3": 1
+     },
+     "startsByClass": {
+      "MotoGP": 21,
+      "Moto2": 40,
+      "Moto3": 39
+     },
+     "podiumsByClass": {
+      "Moto2": 10,
+      "Moto3": 3
+     },
+     "polesByClass": {
+      "Moto2": 7,
+      "Moto3": 2
+     },
+     "fastestLapsByClass": {
+      "Moto2": 3
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": null
+   },
+   "bf95d959-6a60-44f1-84b5-ded861e62578": {
+    "name": "Fabio Quartararo",
+    "number": 20,
+    "country": "FR",
+    "team": "Honda HRC Castrol",
+    "teamColor": "#e50000",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8520,
+    "numberArtSrc": "https://photos.motogp.com/riders/8/4/8434cc35-07c1-4c44-a73b-76286f6091d8/number/20.png",
+    "birthDate": "1999-04-20",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 1,
+     "starts": 220,
+     "wins": 12,
+     "podiums": 36,
+     "poles": 24,
+     "fastestLaps": 14,
+     "sprintWins": 0,
+     "debut": 2017,
+     "titlesByClass": {
+      "MotoGP": 1
+     },
+     "winsByClass": {
+      "MotoGP": 11,
+      "Moto2": 1
+     },
+     "startsByClass": {
+      "MotoGP": 153,
+      "Moto2": 36,
+      "Moto3": 31
+     },
+     "podiumsByClass": {
+      "MotoGP": 32,
+      "Moto2": 2,
+      "Moto3": 2
+     },
+     "polesByClass": {
+      "MotoGP": 21,
+      "Moto2": 1,
+      "Moto3": 2
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 13,
+      "Moto2": 1
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/bf95d959-6a60-44f1-84b5-ded861e62578-20.png"
+   },
+   "4a439bde-305a-4995-b3e7-783fa99f784a": {
+    "name": "Johann Zarco",
+    "number": 5,
+    "country": "FR",
+    "team": "God55 Castrol Honda LCR",
+    "teamColor": "#fafafa",
+    "teamTextColor": "#383838",
+    "legacyId": 7236,
+    "numberArtSrc": "https://photos.motogp.com/riders/0/b/0b1f5c74-5cf4-48e9-a78d-f5d1bee34f2b/number/5.png",
+    "birthDate": "1990-07-16",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 2,
+     "starts": 318,
+     "wins": 18,
+     "podiums": 64,
+     "poles": 27,
+     "fastestLaps": 23,
+     "sprintWins": 0,
+     "debut": 2009,
+     "titlesByClass": {
+      "Moto2": 2
+     },
+     "winsByClass": {
+      "MotoGP": 2,
+      "Moto2": 15,
+      "125cc": 1
+     },
+     "startsByClass": {
+      "MotoGP": 181,
+      "Moto2": 88,
+      "125cc": 49
+     },
+     "podiumsByClass": {
+      "MotoGP": 23,
+      "Moto2": 30,
+      "125cc": 11
+     },
+     "polesByClass": {
+      "MotoGP": 8,
+      "Moto2": 15,
+      "125cc": 4
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 11,
+      "Moto2": 7,
+      "125cc": 5
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/4a439bde-305a-4995-b3e7-783fa99f784a-5.png"
+   },
+   "96d9b2b4-a26b-427f-b76a-6e1294c341c0": {
+    "name": "David Alonso",
+    "number": 80,
+    "country": "CO",
+    "team": "Pro Honda LCR",
+    "teamColor": "#fafafa",
+    "teamTextColor": "#383838",
+    "legacyId": 10227,
+    "numberArtSrc": "https://photos.motogp.com/riders/4/4/447793df-b2b1-4617-9df9-6d7f9b3ec30c/number/80_David_Alonso.png",
+    "birthDate": "2006-04-25",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 1,
+     "starts": 84,
+     "wins": 21,
+     "podiums": 33,
+     "poles": 9,
+     "fastestLaps": 11,
+     "sprintWins": 0,
+     "debut": 2025,
+     "titlesByClass": {
+      "Moto3": 1
+     },
+     "winsByClass": {
+      "Moto2": 3,
+      "Moto3": 18
+     },
+     "startsByClass": {
+      "Moto2": 42,
+      "Moto3": 42
+     },
+     "podiumsByClass": {
+      "Moto2": 10,
+      "Moto3": 23
+     },
+     "polesByClass": {
+      "Moto2": 2,
+      "Moto3": 7
+     },
+     "fastestLapsByClass": {
+      "Moto2": 5,
+      "Moto3": 6
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/96d9b2b4-a26b-427f-b76a-6e1294c341c0-80_David_Alonso.png"
+   },
+   "eec1a409-dafe-41b8-957a-200f75f57ed5": {
+    "name": "Nicolo Bulega",
+    "number": 16,
+    "country": "IT",
+    "team": "Pertamina Enduro VR46 Racing Team",
+    "teamColor": "#dafe03",
+    "teamTextColor": "#1b2027",
+    "legacyId": 8756,
+    "numberArtSrc": null,
+    "birthDate": "1999-10-16",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 101,
+     "wins": 0,
+     "podiums": 2,
+     "poles": 2,
+     "fastestLaps": 2,
+     "sprintWins": 0,
+     "debut": 2019,
+     "titlesByClass": {},
+     "winsByClass": {},
+     "startsByClass": {
+      "MotoGP": 2,
+      "Moto2": 49,
+      "Moto3": 50
+     },
+     "podiumsByClass": {
+      "Moto3": 2
+     },
+     "polesByClass": {
+      "Moto3": 2
+     },
+     "fastestLapsByClass": {
+      "Moto3": 2
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": null
+   },
+   "71052114-5bce-4307-908c-4cc2bd387aac": {
+    "name": "Fermin Aldeguer",
+    "number": 54,
+    "country": "ES",
+    "team": "Pertamina Enduro VR46 Racing Team",
+    "teamColor": "#dafe03",
+    "teamTextColor": "#1b2027",
+    "legacyId": 9867,
+    "numberArtSrc": "https://photos.motogp.com/riders/1/f/1fe651c1-1a97-4f89-ab3a-17272be5671a/number/54_Fermin_Aldeguer.png",
+    "birthDate": "2005-04-05",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 105,
+     "wins": 9,
+     "podiums": 16,
+     "poles": 8,
+     "fastestLaps": 8,
+     "sprintWins": 0,
+     "debut": 2021,
+     "titlesByClass": {},
+     "winsByClass": {
+      "MotoGP": 1,
+      "Moto2": 8
+     },
+     "startsByClass": {
+      "MotoGP": 38,
+      "Moto2": 67
+     },
+     "podiumsByClass": {
+      "MotoGP": 4,
+      "Moto2": 12
+     },
+     "polesByClass": {
+      "Moto2": 8
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 2,
+      "Moto2": 6
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/71052114-5bce-4307-908c-4cc2bd387aac-54_Fermin_Aldeguer.png"
+   },
+   "c883a3b8-17ce-419d-b71b-32c252f6fc7e": {
+    "name": "Toprak Razgatlioglu",
+    "number": 7,
+    "country": "TR",
+    "team": "Prima Pramac Yamaha MotoGP",
+    "teamColor": "#504bcc",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8298,
+    "numberArtSrc": null,
+    "birthDate": "1996-10-16",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 17,
+     "wins": 0,
+     "podiums": 0,
+     "poles": 0,
+     "fastestLaps": 0,
+     "sprintWins": 0,
+     "debut": 2026,
+     "titlesByClass": {},
+     "winsByClass": {},
+     "startsByClass": {
+      "MotoGP": 17
+     },
+     "podiumsByClass": {},
+     "polesByClass": {},
+     "fastestLapsByClass": {}
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": null
+   },
+   "28d22e58-56c2-4c94-97fc-09453bfa089f": {
+    "name": "Izan Guevara",
+    "number": 28,
+    "country": "ES",
+    "team": "Prima Pramac Yamaha MotoGP™",
+    "teamColor": "#504bcc",
+    "teamTextColor": "#ffffff",
+    "legacyId": 10033,
+    "numberArtSrc": "https://photos.motogp.com/riders/4/3/43d453f2-1480-4436-a3a4-bdc4c984d525/number/28_Izan_Guevara.png",
+    "birthDate": "2004-06-28",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 1,
+     "starts": 119,
+     "wins": 13,
+     "podiums": 26,
+     "poles": 10,
+     "fastestLaps": 8,
+     "sprintWins": 0,
+     "debut": 2023,
+     "titlesByClass": {
+      "Moto3": 1
+     },
+     "winsByClass": {
+      "Moto2": 5,
+      "Moto3": 8
+     },
+     "startsByClass": {
+      "Moto2": 81,
+      "Moto3": 38
+     },
+     "podiumsByClass": {
+      "Moto2": 13,
+      "Moto3": 13
+     },
+     "polesByClass": {
+      "Moto2": 5,
+      "Moto3": 5
+     },
+     "fastestLapsByClass": {
+      "Moto2": 2,
+      "Moto3": 6
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/28d22e58-56c2-4c94-97fc-09453bfa089f-28_Izan_Guevara.png"
+   },
+   "525b1551-f10b-4cfd-9b43-59af6fca654b": {
+    "name": "Fabio Di Giannantonio",
+    "number": 49,
+    "country": "IT",
+    "team": "Red Bull KTM Factory Racing",
+    "teamColor": "#ff7e27",
+    "teamTextColor": "#383838",
+    "legacyId": 8539,
+    "numberArtSrc": "https://photos.motogp.com/riders/e/5/e53e3913-315d-42b6-88ef-04284a938ddb/number/49.png",
+    "birthDate": "1998-10-10",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 207,
+     "wins": 5,
+     "podiums": 31,
+     "poles": 4,
+     "fastestLaps": 6,
+     "sprintWins": 0,
+     "debut": 2019,
+     "titlesByClass": {},
+     "winsByClass": {
+      "MotoGP": 2,
+      "Moto2": 1,
+      "Moto3": 2
+     },
+     "startsByClass": {
+      "MotoGP": 100,
+      "Moto2": 52,
+      "Moto3": 55
+     },
+     "podiumsByClass": {
+      "MotoGP": 9,
+      "Moto2": 8,
+      "Moto3": 14
+     },
+     "polesByClass": {
+      "MotoGP": 3,
+      "Moto2": 1
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 3,
+      "Moto3": 3
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/525b1551-f10b-4cfd-9b43-59af6fca654b-49.png"
+   },
+   "41195f0f-9817-4a4d-913e-c1fbbb351d9b": {
+    "name": "Alex Marquez",
+    "number": 73,
+    "country": "ES",
+    "team": "Red Bull KTM Factory Racing",
+    "teamColor": "#ff7e27",
+    "teamTextColor": "#383838",
+    "legacyId": 8173,
+    "numberArtSrc": "https://photos.motogp.com/riders/6/d/6d5849a9-5b0d-48f5-ab1d-1245a4e5ecd1/number/73.png",
+    "birthDate": "1996-04-23",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 2,
+     "starts": 262,
+     "wins": 16,
+     "podiums": 58,
+     "poles": 18,
+     "fastestLaps": 25,
+     "sprintWins": 6,
+     "debut": 2015,
+     "titlesByClass": {
+      "Moto2": 1,
+      "Moto3": 1
+     },
+     "winsByClass": {
+      "MotoGP": 4,
+      "Moto2": 8,
+      "Moto3": 4
+     },
+     "startsByClass": {
+      "MotoGP": 127,
+      "Moto2": 89,
+      "Moto3": 46
+     },
+     "podiumsByClass": {
+      "MotoGP": 20,
+      "Moto2": 23,
+      "Moto3": 15
+     },
+     "polesByClass": {
+      "MotoGP": 3,
+      "Moto2": 12,
+      "Moto3": 3
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 8,
+      "Moto2": 10,
+      "Moto3": 7
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/41195f0f-9817-4a4d-913e-c1fbbb351d9b-73.png"
+   },
+   "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a": {
+    "name": "Luca Marini",
+    "number": 10,
+    "country": "IT",
+    "team": "Tech3 Racing",
+    "teamColor": "#cf4808",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8431,
+    "numberArtSrc": "https://photos.motogp.com/riders/e/4/e4448080-4f42-4a70-9a12-5f5c77a4e4e5/number/10.png",
+    "birthDate": "1997-08-10",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 202,
+     "wins": 6,
+     "podiums": 17,
+     "poles": 7,
+     "fastestLaps": 6,
+     "sprintWins": 0,
+     "debut": 2015,
+     "titlesByClass": {},
+     "winsByClass": {
+      "Moto2": 6
+     },
+     "startsByClass": {
+      "MotoGP": 114,
+      "Moto2": 87,
+      "Moto3": 1
+     },
+     "podiumsByClass": {
+      "MotoGP": 2,
+      "Moto2": 15
+     },
+     "polesByClass": {
+      "MotoGP": 2,
+      "Moto2": 5
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 1,
+      "Moto2": 5
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a-10.png"
+   },
+   "b6abeabd-e023-4537-b808-92844d2b6bd4": {
+    "name": "Senna Agius",
+    "number": 81,
+    "country": "AU",
+    "team": "Tech3 Racing",
+    "teamColor": "#cf4808",
+    "teamTextColor": "#ffffff",
+    "legacyId": 10048,
+    "numberArtSrc": null,
+    "birthDate": "2005-06-09",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 71,
+     "wins": 5,
+     "podiums": 11,
+     "poles": 4,
+     "fastestLaps": 2,
+     "sprintWins": 0,
+     "debut": 2022,
+     "titlesByClass": {},
+     "winsByClass": {
+      "Moto2": 5
+     },
+     "startsByClass": {
+      "Moto2": 71
+     },
+     "podiumsByClass": {
+      "Moto2": 11
+     },
+     "polesByClass": {
+      "Moto2": 4
+     },
+     "fastestLapsByClass": {
+      "Moto2": 2
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": null
+   },
+   "eec1f7dc-b115-44f6-82aa-73130e5c92cf": {
+    "name": "Raul Fernandez",
+    "number": 25,
+    "country": "ES",
+    "team": "SuperFile Trackhouse MotoGP Team",
+    "teamColor": "#098cd7",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8269,
+    "numberArtSrc": "https://photos.motogp.com/riders/e/b/eb938baa-1e25-41a6-ae24-1682217dd94e/number/25.png",
+    "birthDate": "2000-10-23",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 0,
+     "starts": 158,
+     "wins": 13,
+     "podiums": 26,
+     "poles": 14,
+     "fastestLaps": 13,
+     "sprintWins": 2,
+     "debut": 2021,
+     "titlesByClass": {},
+     "winsByClass": {
+      "MotoGP": 3,
+      "Moto2": 8,
+      "Moto3": 2
+     },
+     "startsByClass": {
+      "MotoGP": 98,
+      "Moto2": 18,
+      "Moto3": 42
+     },
+     "podiumsByClass": {
+      "MotoGP": 10,
+      "Moto2": 12,
+      "Moto3": 4
+     },
+     "polesByClass": {
+      "MotoGP": 1,
+      "Moto2": 7,
+      "Moto3": 6
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 5,
+      "Moto2": 7,
+      "Moto3": 1
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/eec1f7dc-b115-44f6-82aa-73130e5c92cf-25.png"
+   },
+   "00db2312-15f2-4333-be5c-4bbff9d17aec": {
+    "name": "Enea Bastianini",
+    "number": 33,
+    "country": "IT",
+    "team": "SuperFile Trackhouse MotoGP™ Team",
+    "teamColor": "#098cd7",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8295,
+    "numberArtSrc": "https://photos.motogp.com/riders/a/2/a2b905bb-19ff-4092-b4dd-cfb1f2333439/number/23.png",
+    "birthDate": "1997-12-30",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 1,
+     "starts": 232,
+     "wins": 13,
+     "podiums": 51,
+     "poles": 11,
+     "fastestLaps": 15,
+     "sprintWins": 2,
+     "debut": 2019,
+     "titlesByClass": {
+      "Moto2": 1
+     },
+     "winsByClass": {
+      "MotoGP": 7,
+      "Moto2": 3,
+      "Moto3": 3
+     },
+     "startsByClass": {
+      "MotoGP": 111,
+      "Moto2": 33,
+      "Moto3": 88
+     },
+     "podiumsByClass": {
+      "MotoGP": 19,
+      "Moto2": 8,
+      "Moto3": 24
+     },
+     "polesByClass": {
+      "MotoGP": 2,
+      "Moto3": 9
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 10,
+      "Moto2": 2,
+      "Moto3": 3
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/00db2312-15f2-4333-be5c-4bbff9d17aec-23.png"
+   },
+   "244b6f51-ac33-40ee-876d-9401dc9d1346": {
+    "name": "Ai Ogura",
+    "number": 79,
+    "country": "JP",
+    "team": "Yamaha Factory Racing Team",
+    "teamColor": "#262626",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8680,
+    "numberArtSrc": "https://photos.motogp.com/riders/c/9/c97f409f-091b-4bb0-84a1-2a5524691eac/number/79_Ai_Ogura.png",
+    "birthDate": "2001-01-26",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 1,
+     "starts": 148,
+     "wins": 7,
+     "podiums": 31,
+     "poles": 7,
+     "fastestLaps": 7,
+     "sprintWins": 0,
+     "debut": 2021,
+     "titlesByClass": {
+      "Moto2": 1
+     },
+     "winsByClass": {
+      "MotoGP": 1,
+      "Moto2": 6
+     },
+     "startsByClass": {
+      "MotoGP": 37,
+      "Moto2": 74,
+      "Moto3": 37
+     },
+     "podiumsByClass": {
+      "MotoGP": 4,
+      "Moto2": 19,
+      "Moto3": 8
+     },
+     "polesByClass": {
+      "MotoGP": 1,
+      "Moto2": 5,
+      "Moto3": 1
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 2,
+      "Moto2": 3,
+      "Moto3": 2
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/244b6f51-ac33-40ee-876d-9401dc9d1346-79_Ai_Ogura.png"
+   },
+   "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc": {
+    "name": "Jorge Martin",
+    "number": 89,
+    "country": "ES",
+    "team": "Yamaha Factory Racing Team",
+    "teamColor": "#262626",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8146,
+    "numberArtSrc": "https://photos.motogp.com/riders/1/1/11ecf4dc-15ad-4370-8297-5d07e5affa92/number/89.png",
+    "birthDate": "1998-01-29",
+    "profileFetched": "2026-12-04",
+    "career": {
+     "titles": 2,
+     "starts": 200,
+     "wins": 19,
+     "podiums": 70,
+     "poles": 45,
+     "fastestLaps": 14,
+     "sprintWins": 20,
+     "debut": 2019,
+     "titlesByClass": {
+      "MotoGP": 1,
+      "Moto3": 1
+     },
+     "winsByClass": {
+      "MotoGP": 9,
+      "Moto2": 2,
+      "Moto3": 8
+     },
+     "startsByClass": {
+      "MotoGP": 101,
+      "Moto2": 32,
+      "Moto3": 67
+     },
+     "podiumsByClass": {
+      "MotoGP": 42,
+      "Moto2": 8,
+      "Moto3": 20
+     },
+     "polesByClass": {
+      "MotoGP": 24,
+      "Moto2": 1,
+      "Moto3": 20
+     },
+     "fastestLapsByClass": {
+      "MotoGP": 6,
+      "Moto2": 3,
+      "Moto3": 5
+     }
+    },
+    "careerFetched": "2026-12-04",
+    "prev": null,
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc-89.png"
+   }
+  },
+  "Moto2": {},
+  "Moto3": {}
+ },
+ "standings": {},
+ "entryList": {
+  "published": true,
+  "MotoGP": [
+   "66b78301-5826-4986-b11e-fa68a7bd77a7",
+   "e622ec5b-5ccf-457c-a67f-ec028f0ddf6e",
+   "f55f9c34-8621-437b-ae04-ae2418720204",
+   "845c70b2-fe9b-40b6-a558-692cf5f9e6da",
+   "ea39a0af-95d3-4a37-81a7-f332efdb9216",
+   "e2479f8e-dad8-4191-9a6c-9d4aafa8c3a3",
+   "bf95d959-6a60-44f1-84b5-ded861e62578",
+   "4a439bde-305a-4995-b3e7-783fa99f784a",
+   "96d9b2b4-a26b-427f-b76a-6e1294c341c0",
+   "eec1a409-dafe-41b8-957a-200f75f57ed5",
+   "71052114-5bce-4307-908c-4cc2bd387aac",
+   "c883a3b8-17ce-419d-b71b-32c252f6fc7e",
+   "28d22e58-56c2-4c94-97fc-09453bfa089f",
+   "525b1551-f10b-4cfd-9b43-59af6fca654b",
+   "41195f0f-9817-4a4d-913e-c1fbbb351d9b",
+   "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a",
+   "b6abeabd-e023-4537-b808-92844d2b6bd4",
+   "eec1f7dc-b115-44f6-82aa-73130e5c92cf",
+   "00db2312-15f2-4333-be5c-4bbff9d17aec",
+   "244b6f51-ac33-40ee-876d-9401dc9d1346",
+   "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc"
+  ],
+  "Moto2": [],
+  "Moto3": [],
+  "changed": "2026-12-04",
+  "firstPublished": "2026-12-04T01:08:58.966Z"
+ },
+ "teams": {
+  "MotoGP": {
+   "byTeam": {
+    "aprilia racing": {
+     "name": "Aprilia Racing",
+     "color": "#5f259f",
+     "textColor": "#ffffff",
+     "source": "api"
+    },
+    "bk8 gresini racing motogp": {
+     "name": "BK8 Gresini Racing MotoGP",
+     "color": "#9baee4",
+     "textColor": "#383838",
+     "source": "api"
+    },
+    "bk8 gresini racing motogp™": {
+     "name": "BK8 Gresini Racing MotoGP",
+     "color": "#9baee4",
+     "textColor": "#383838",
+     "source": "api"
+    },
+    "ducati lenovo team": {
+     "name": "Ducati Lenovo Team",
+     "color": "#ad0000",
+     "textColor": "#ffffff",
+     "source": "api"
+    },
+    "honda hrc castrol": {
+     "name": "Honda HRC Castrol",
+     "color": "#e50000",
+     "textColor": "#ffffff",
+     "source": "api"
+    },
+    "honda lcr": {
+     "name": "Honda LCR",
+     "color": "#fafafa",
+     "textColor": "#383838",
+     "source": "api"
+    },
+    "god55 castrol honda lcr": {
+     "name": "Honda LCR",
+     "color": "#fafafa",
+     "textColor": "#383838",
+     "source": "api"
+    },
+    "pro honda lcr": {
+     "name": "Honda LCR",
+     "color": "#fafafa",
+     "textColor": "#383838",
+     "source": "api"
+    },
+    "pertamina enduro vr46 racing team": {
+     "name": "Pertamina Enduro VR46 Racing Team",
+     "color": "#dafe03",
+     "textColor": "#1b2027",
+     "source": "image",
+     "bg": "https://photos.motogp.com/teams/4/1/4130a48f-fa91-48be-a50c-f8a2e3f863a0/teamname-bg.png"
+    },
+    "prima pramac yamaha motogp": {
+     "name": "Prima Pramac Yamaha MotoGP",
+     "color": "#504bcc",
+     "textColor": "#ffffff",
+     "source": "image",
+     "bg": "https://photos.motogp.com/teams/5/9/598ccfb2-e0f1-4ad7-92b7-00ec9238a72c/teamname-bg.png"
+    },
+    "prima pramac yamaha motogp™": {
+     "name": "Prima Pramac Yamaha MotoGP",
+     "color": "#504bcc",
+     "textColor": "#ffffff",
+     "source": "image",
+     "bg": "https://photos.motogp.com/teams/5/9/598ccfb2-e0f1-4ad7-92b7-00ec9238a72c/teamname-bg.png"
+    },
+    "red bull ktm factory racing": {
+     "name": "Red Bull KTM Factory Racing",
+     "color": "#ff7e27",
+     "textColor": "#383838",
+     "source": "api"
+    },
+    "red bull ktm tech3": {
+     "name": "Red Bull KTM Tech3",
+     "color": "#cf4808",
+     "textColor": "#ffffff",
+     "source": "image",
+     "bg": "https://photos.motogp.com/teams/8/a/8a8633cd-a3e2-4a3d-aa24-66b99014a9dd/teamname-bg.png"
+    },
+    "tech3 racing": {
+     "name": "Red Bull KTM Tech3",
+     "color": "#cf4808",
+     "textColor": "#ffffff",
+     "source": "image",
+     "bg": "https://photos.motogp.com/teams/8/a/8a8633cd-a3e2-4a3d-aa24-66b99014a9dd/teamname-bg.png"
+    },
+    "superfile trackhouse motogp team": {
+     "name": "SuperFile Trackhouse MotoGP Team",
+     "color": "#098cd7",
+     "textColor": "#ffffff",
+     "source": "image",
+     "bg": "https://photos.motogp.com/teams/8/5/8532f5e4-c2f3-417b-8c76-09302a826dd4/teamname-bg.png"
+    },
+    "superfile trackhouse motogp™ team": {
+     "name": "SuperFile Trackhouse MotoGP Team",
+     "color": "#098cd7",
+     "textColor": "#ffffff",
+     "source": "image",
+     "bg": "https://photos.motogp.com/teams/8/5/8532f5e4-c2f3-417b-8c76-09302a826dd4/teamname-bg.png"
+    },
+    "yamaha factory racing team": {
+     "name": "Yamaha Factory Racing Team",
+     "color": "#262626",
+     "textColor": "#ffffff",
+     "source": "api"
+    }
+   },
+   "byRider": {
+    "66b78301-5826-4986-b11e-fa68a7bd77a7": "aprilia racing",
+    "e622ec5b-5ccf-457c-a67f-ec028f0ddf6e": "aprilia racing",
+    "f55f9c34-8621-437b-ae04-ae2418720204": "bk8 gresini racing motogp",
+    "845c70b2-fe9b-40b6-a558-692cf5f9e6da": "bk8 gresini racing motogp",
+    "ea39a0af-95d3-4a37-81a7-f332efdb9216": "ducati lenovo team",
+    "e2479f8e-dad8-4191-9a6c-9d4aafa8c3a3": "honda hrc castrol",
+    "bf95d959-6a60-44f1-84b5-ded861e62578": "honda hrc castrol",
+    "4a439bde-305a-4995-b3e7-783fa99f784a": "honda lcr",
+    "96d9b2b4-a26b-427f-b76a-6e1294c341c0": "honda lcr",
+    "eec1a409-dafe-41b8-957a-200f75f57ed5": "pertamina enduro vr46 racing team",
+    "71052114-5bce-4307-908c-4cc2bd387aac": "pertamina enduro vr46 racing team",
+    "c883a3b8-17ce-419d-b71b-32c252f6fc7e": "prima pramac yamaha motogp",
+    "28d22e58-56c2-4c94-97fc-09453bfa089f": "prima pramac yamaha motogp",
+    "525b1551-f10b-4cfd-9b43-59af6fca654b": "red bull ktm factory racing",
+    "41195f0f-9817-4a4d-913e-c1fbbb351d9b": "red bull ktm factory racing",
+    "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a": "red bull ktm tech3",
+    "b6abeabd-e023-4537-b808-92844d2b6bd4": "red bull ktm tech3",
+    "eec1f7dc-b115-44f6-82aa-73130e5c92cf": "superfile trackhouse motogp team",
+    "00db2312-15f2-4333-be5c-4bbff9d17aec": "superfile trackhouse motogp team",
+    "244b6f51-ac33-40ee-876d-9401dc9d1346": "yamaha factory racing team",
+    "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc": "yamaha factory racing team"
+   }
+  },
+  "Moto2": {
+   "byTeam": {},
+   "byRider": {}
+  },
+  "Moto3": {
+   "byTeam": {},
+   "byRider": {}
+  }
+ },
+ "flags": {
+  "AU": "assets/flags/au.svg",
+  "BR": "assets/flags/br.svg",
+  "CO": "assets/flags/co.svg",
+  "ES": "assets/flags/es.svg",
+  "FR": "assets/flags/fr.svg",
+  "IT": "assets/flags/it.svg",
+  "JP": "assets/flags/jp.svg",
+  "TR": "assets/flags/tr.svg"
+ }
+}
