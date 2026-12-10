@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-07T00:18:07.672Z",
+ "updatedAt": "2026-12-10T14:31:50.337Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -60,7 +60,7 @@
       "Moto3": 2
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/66b78301-5826-4986-b11e-fa68a7bd77a7-63_Francesco_Bagnaia.png"
@@ -111,7 +111,7 @@
       "Moto2": 1
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/e622ec5b-5ccf-457c-a67f-ec028f0ddf6e-72.png"
@@ -163,7 +163,7 @@
       "Moto3": 5
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/f55f9c34-8621-437b-ae04-ae2418720204-36.png"
@@ -210,7 +210,7 @@
       "Moto3": 4
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/845c70b2-fe9b-40b6-a558-692cf5f9e6da-96_Daniel_Holgado.png"
@@ -265,7 +265,7 @@
       "Moto3": 1
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/ea39a0af-95d3-4a37-81a7-f332efdb9216-37_Pedro_Acosta.png"
@@ -314,7 +314,7 @@
       "Moto2": 3
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": null
@@ -366,7 +366,7 @@
       "Moto2": 1
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/bf95d959-6a60-44f1-84b5-ded861e62578-20.png"
@@ -420,7 +420,7 @@
       "125cc": 5
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/4a439bde-305a-4995-b3e7-783fa99f784a-5.png"
@@ -469,7 +469,7 @@
       "Moto3": 6
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/96d9b2b4-a26b-427f-b76a-6e1294c341c0-80_David_Alonso.png"
@@ -511,7 +511,7 @@
       "Moto3": 2
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": null
@@ -557,7 +557,7 @@
       "Moto2": 6
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/71052114-5bce-4307-908c-4cc2bd387aac-54_Fermin_Aldeguer.png"
@@ -591,7 +591,7 @@
      "polesByClass": {},
      "fastestLapsByClass": {}
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": null
@@ -640,7 +640,7 @@
       "Moto3": 6
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/28d22e58-56c2-4c94-97fc-09453bfa089f-28_Izan_Guevara.png"
@@ -690,7 +690,7 @@
       "Moto3": 3
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/525b1551-f10b-4cfd-9b43-59af6fca654b-49.png"
@@ -745,7 +745,7 @@
       "Moto3": 7
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/41195f0f-9817-4a4d-913e-c1fbbb351d9b-73.png"
@@ -792,7 +792,7 @@
       "Moto2": 5
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a-10.png"
@@ -834,7 +834,7 @@
       "Moto2": 2
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": null
@@ -886,7 +886,7 @@
       "Moto3": 1
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/eec1f7dc-b115-44f6-82aa-73130e5c92cf-25.png"
@@ -939,7 +939,7 @@
       "Moto3": 3
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/00db2312-15f2-4333-be5c-4bbff9d17aec-23.png"
@@ -992,7 +992,7 @@
       "Moto3": 2
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/244b6f51-ac33-40ee-876d-9401dc9d1346-79_Ai_Ogura.png"
@@ -1047,7 +1047,7 @@
       "Moto3": 5
      }
     },
-    "careerFetched": "2026-12-07",
+    "careerFetched": "2026-12-10",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": "assets/numbers/5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc-89.png"
