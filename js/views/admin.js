@@ -41,6 +41,11 @@ function joinSection(st) {
     </div>
     <label class="edit-check" style="margin-top:8px">
       <input type="checkbox" data-action="admin-join-approval" ${st.season.join_approval ? "checked" : ""}> ${t("adminJoinApproval")}
+    </label>
+    <label class="edit-check" style="margin-top:8px">
+      ${t("adminMaxPlayers")}
+      <input type="number" class="inline-input" style="width:6em" min="1" max="5000" step="1" value="${esc(String(st.season.max_players ?? 500))}" data-action="admin-max-players" aria-label="${esc(t("adminMaxPlayers"))}">
+      <span class="muted small">${t("adminMaxPlayersNow", { n: (st.players ?? []).length })}</span>
     </label>`;
 }
 

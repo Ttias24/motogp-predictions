@@ -91,6 +91,22 @@ function storedTokenHint() {
 
 export function renderPredict(ctx) {
   const st = ctx.state.predict;
+  const body = predictBody(ctx);
+  if (!st?.entry || !st.token) return body;
+  // Länken som tar spelaren tillbaka hit från en annan enhet.
+  const url = `${location.origin}${location.pathname}#/tippa/${st.token}`;
+  return `${body}<details class="card my-link">
+      <summary>${t("predictOtherDevice")}</summary>
+      <p class="muted small">${t("predictOtherDeviceHelp")}</p>
+      <div class="edit-actions">
+        <input type="text" readonly class="inline-input link-out wide" value="${esc(url)}" aria-label="${esc(t("joinYourLink"))}">
+        <button type="button" class="btn ghost" data-action="copy-text" data-text="${esc(url)}">${t("copy")}</button>
+      </div>
+    </details>`;
+}
+
+function predictBody(ctx) {
+  const st = ctx.state.predict;
   if (!isConfigured()) return empty(t("dbNotConfigured"));
   if (!st?.token) return `<section class="card"><h2>${t("nav.predict")}</h2><p>${t("predictNoToken")}</p></section>`;
   if (st.error) return `<section class="card"><h2>${t("nav.predict")}</h2><p class="warn">${esc(errorText(st.error))}</p></section>`;

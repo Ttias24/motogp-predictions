@@ -287,6 +287,8 @@ th { text-align: left; font-size: var(--fs-xs); text-transform: uppercase; lette
 details.rules { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
 details.rules summary { cursor: pointer; font-weight: 600; color: var(--muted); }
 details.rules ul { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+details.my-link summary { cursor: pointer; font-weight: 600; color: var(--muted); }
+details.my-link[open] summary { margin-bottom: 8px; }
 
 /* Spelarbrickor: små rutor i spelarens färg med rollen (1–5, BU, DNF). Hela gruppen är en knapp
    som visar vilka som tippat föraren. */

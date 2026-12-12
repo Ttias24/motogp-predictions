@@ -12,6 +12,7 @@ const TEXT = {
         [
           "Visningsnamn och tips. När tipsperioden har stängt visas de för alla och sparas i sidans offentliga kodförråd på GitHub, även i dess historik.",
           "Inbjudningskoden, bara som hash (går inte att läsa tillbaka).",
+          "En krypterad säkerhetskopia av databasen görs varje dag och sparas i 90 dagar på GitHub. Bara administratören kan läsa den.",
         ],
       ],
       ["Administratörer", ["E-postadressen för inloggning, hos Supabase."]],
@@ -28,7 +29,7 @@ const TEXT = {
       ],
       ["Ändra eller ta bort", ["Kontakta administratören."]],
     ],
-    updated: "Senast ändrad: 23 november 2026",
+    updated: "Senast ändrad: 12 december 2026",
   },
   en: {
     title: "Privacy",
@@ -36,8 +37,9 @@ const TEXT = {
       [
         "Players",
         [
-          "Display name and picks. After the deadline they're shown to everyone and saved in the site's public code repository on GitHub, including its history.",
+          "Display name and picks. After picks close they're shown to everyone and saved in the site's public code repository on GitHub, including its history.",
           "The invite code, only as a hash (can't be read back).",
+          "An encrypted backup of the database is made daily and kept for 90 days on GitHub. Only the admin can read it.",
         ],
       ],
       ["Admins", ["The email address used to sign in, held by Supabase."]],
@@ -54,7 +56,7 @@ const TEXT = {
       ],
       ["Change or remove", ["Contact the admin."]],
     ],
-    updated: "Last changed: 23 November 2026",
+    updated: "Last changed: 12 December 2026",
   },
 };
 

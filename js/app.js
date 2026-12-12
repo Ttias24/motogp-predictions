@@ -796,6 +796,17 @@ document.addEventListener("change", async (e) => {
     render();
     return;
   }
+  if (act === "admin-max-players") {
+    const n = Math.round(Number(el.value));
+    if (!(n >= 1 && n <= 5000)) {
+      el.value = state.admin.season.max_players ?? 500;
+      return;
+    }
+    await adminDo(async (a) => {
+      a.season = await remote.updateSeason(a.year, { max_players: n });
+    }, t("adminSaved"));
+    return;
+  }
   if (act === "admin-join-approval") {
     await adminDo(async (a) => {
       a.season = await remote.updateSeason(a.year, { join_approval: el.checked });

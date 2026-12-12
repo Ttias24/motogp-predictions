@@ -1,0 +1,39 @@
+# Daglig privat säkerhetskopia av databasen (säsonger, spelare, tips – även under öppen period).
+# Kopian krypteras med backup/backup-public-key.pem och sparas som en artefakt i 90 dagar
+# under fliken Actions. Bara den privata nyckeln kan läsa den: se scripts/decrypt-backup.mjs.
+name: Privat säkerhetskopia
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # varje dag 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Hämta och kryptera
+        env:
+          BACKUP_KEY: ${{ secrets.BACKUP_KEY }}
+        run: node scripts/backup-private.mjs backup-out
+      - uses: actions/upload-artifact@v7
+        with:
+          name: tipset-backup-${{ github.run_id }}
+          path: backup-out/*.enc.json
+          retention-days: 90
+          if-no-files-found: error
+      - name: Håll schemat aktivt
+        # GitHub pausar schemalagda körningar efter 60 dagar utan aktivitet i repot.
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/backup-private.yml/enable"
