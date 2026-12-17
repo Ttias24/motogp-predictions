@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-17T05:56:47.329Z",
+ "updatedAt": "2026-12-17T19:45:47.087Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -843,7 +843,7 @@
     "name": "Raul Fernandez",
     "number": 25,
     "country": "ES",
-    "team": "SuperFile Trackhouse MotoGP Team",
+    "team": "Ducati Lenovo Team",
     "teamColor": "#098cd7",
     "teamTextColor": "#ffffff",
     "legacyId": 8269,
@@ -1064,6 +1064,7 @@
    "e622ec5b-5ccf-457c-a67f-ec028f0ddf6e",
    "f55f9c34-8621-437b-ae04-ae2418720204",
    "845c70b2-fe9b-40b6-a558-692cf5f9e6da",
+   "eec1f7dc-b115-44f6-82aa-73130e5c92cf",
    "ea39a0af-95d3-4a37-81a7-f332efdb9216",
    "e2479f8e-dad8-4191-9a6c-9d4aafa8c3a3",
    "bf95d959-6a60-44f1-84b5-ded861e62578",
@@ -1077,14 +1078,13 @@
    "41195f0f-9817-4a4d-913e-c1fbbb351d9b",
    "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a",
    "b6abeabd-e023-4537-b808-92844d2b6bd4",
-   "eec1f7dc-b115-44f6-82aa-73130e5c92cf",
    "00db2312-15f2-4333-be5c-4bbff9d17aec",
    "244b6f51-ac33-40ee-876d-9401dc9d1346",
    "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc"
   ],
   "Moto2": [],
   "Moto3": [],
-  "changed": "2026-12-04",
+  "changed": "2026-12-17",
   "firstPublished": "2026-12-04T01:08:58.966Z"
  },
  "teams": {
@@ -1205,6 +1205,7 @@
     "e622ec5b-5ccf-457c-a67f-ec028f0ddf6e": "aprilia racing",
     "f55f9c34-8621-437b-ae04-ae2418720204": "bk8 gresini racing motogp",
     "845c70b2-fe9b-40b6-a558-692cf5f9e6da": "bk8 gresini racing motogp",
+    "eec1f7dc-b115-44f6-82aa-73130e5c92cf": "superfile trackhouse motogp team",
     "ea39a0af-95d3-4a37-81a7-f332efdb9216": "ducati lenovo team",
     "e2479f8e-dad8-4191-9a6c-9d4aafa8c3a3": "honda hrc castrol",
     "bf95d959-6a60-44f1-84b5-ded861e62578": "honda hrc castrol",
@@ -1218,7 +1219,6 @@
     "41195f0f-9817-4a4d-913e-c1fbbb351d9b": "red bull ktm factory racing",
     "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a": "red bull ktm tech3",
     "b6abeabd-e023-4537-b808-92844d2b6bd4": "red bull ktm tech3",
-    "eec1f7dc-b115-44f6-82aa-73130e5c92cf": "superfile trackhouse motogp team",
     "00db2312-15f2-4333-be5c-4bbff9d17aec": "superfile trackhouse motogp team",
     "244b6f51-ac33-40ee-876d-9401dc9d1346": "yamaha factory racing team",
     "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc": "yamaha factory racing team"
