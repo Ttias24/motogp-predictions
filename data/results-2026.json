@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-17T05:56:46.328Z",
+ "updatedAt": "2026-12-18T00:38:55.285Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -14493,7 +14493,7 @@
     "legacyId": 8756,
     "numberArtSrc": null,
     "birthDate": "1999-10-16",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 101,

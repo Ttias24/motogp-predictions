@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-17T19:45:47.087Z",
+ "updatedAt": "2026-12-18T00:38:57.923Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -20,7 +20,7 @@
     "legacyId": 8273,
     "numberArtSrc": "https://photos.motogp.com/riders/2/5/2585fdb8-5fb5-43b6-a12d-ccb5ba31c0a4/number/63_Francesco_Bagnaia.png",
     "birthDate": "1997-01-14",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 3,
      "starts": 251,
@@ -75,7 +75,7 @@
     "legacyId": 8688,
     "numberArtSrc": "https://photos.motogp.com/riders/4/e/4ed5e1ab-96d4-413c-87b2-448bbc27f897/number/72.png",
     "birthDate": "1998-11-12",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 193,
@@ -126,7 +126,7 @@
     "legacyId": 8141,
     "numberArtSrc": "https://photos.motogp.com/riders/c/d/cd78607d-6bfb-49be-bb76-113e4170be56/number/36.png",
     "birthDate": "1997-09-01",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 2,
      "starts": 192,
@@ -178,7 +178,7 @@
     "legacyId": 8671,
     "numberArtSrc": "https://photos.motogp.com/riders/c/a/ca923a83-86a6-4f1b-bbd5-f3682f620b41/number/96_Daniel_Holgado.png",
     "birthDate": "2005-04-27",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 106,
@@ -225,7 +225,7 @@
     "legacyId": 8658,
     "numberArtSrc": "https://photos.motogp.com/riders/a/6/a6bdb0dc-5ffa-4275-a399-30d22ea7ab85/number/37_Pedro_Acosta.png",
     "birthDate": "2004-05-25",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 2,
      "starts": 118,
@@ -280,7 +280,7 @@
     "legacyId": 10257,
     "numberArtSrc": null,
     "birthDate": "2004-04-23",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 1,
      "starts": 100,
@@ -329,7 +329,7 @@
     "legacyId": 8520,
     "numberArtSrc": "https://photos.motogp.com/riders/8/4/8434cc35-07c1-4c44-a73b-76286f6091d8/number/20.png",
     "birthDate": "1999-04-20",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 1,
      "starts": 220,
@@ -381,7 +381,7 @@
     "legacyId": 7236,
     "numberArtSrc": "https://photos.motogp.com/riders/0/b/0b1f5c74-5cf4-48e9-a78d-f5d1bee34f2b/number/5.png",
     "birthDate": "1990-07-16",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 2,
      "starts": 318,
@@ -435,7 +435,7 @@
     "legacyId": 10227,
     "numberArtSrc": "https://photos.motogp.com/riders/4/4/447793df-b2b1-4617-9df9-6d7f9b3ec30c/number/80_David_Alonso.png",
     "birthDate": "2006-04-25",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 1,
      "starts": 84,
@@ -484,7 +484,7 @@
     "legacyId": 8756,
     "numberArtSrc": null,
     "birthDate": "1999-10-16",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 101,
@@ -526,7 +526,7 @@
     "legacyId": 9867,
     "numberArtSrc": "https://photos.motogp.com/riders/1/f/1fe651c1-1a97-4f89-ab3a-17272be5671a/number/54_Fermin_Aldeguer.png",
     "birthDate": "2005-04-05",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 105,
@@ -572,7 +572,7 @@
     "legacyId": 8298,
     "numberArtSrc": null,
     "birthDate": "1996-10-16",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 17,
@@ -606,7 +606,7 @@
     "legacyId": 10033,
     "numberArtSrc": "https://photos.motogp.com/riders/4/3/43d453f2-1480-4436-a3a4-bdc4c984d525/number/28_Izan_Guevara.png",
     "birthDate": "2004-06-28",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 1,
      "starts": 119,
@@ -655,7 +655,7 @@
     "legacyId": 8539,
     "numberArtSrc": "https://photos.motogp.com/riders/e/5/e53e3913-315d-42b6-88ef-04284a938ddb/number/49.png",
     "birthDate": "1998-10-10",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 207,
@@ -705,7 +705,7 @@
     "legacyId": 8173,
     "numberArtSrc": "https://photos.motogp.com/riders/6/d/6d5849a9-5b0d-48f5-ab1d-1245a4e5ecd1/number/73.png",
     "birthDate": "1996-04-23",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 2,
      "starts": 262,
@@ -760,7 +760,7 @@
     "legacyId": 8431,
     "numberArtSrc": "https://photos.motogp.com/riders/e/4/e4448080-4f42-4a70-9a12-5f5c77a4e4e5/number/10.png",
     "birthDate": "1997-08-10",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 202,
@@ -807,7 +807,7 @@
     "legacyId": 10048,
     "numberArtSrc": null,
     "birthDate": "2005-06-09",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 71,
@@ -849,7 +849,7 @@
     "legacyId": 8269,
     "numberArtSrc": "https://photos.motogp.com/riders/e/b/eb938baa-1e25-41a6-ae24-1682217dd94e/number/25.png",
     "birthDate": "2000-10-23",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 0,
      "starts": 158,
@@ -901,7 +901,7 @@
     "legacyId": 8295,
     "numberArtSrc": "https://photos.motogp.com/riders/a/2/a2b905bb-19ff-4092-b4dd-cfb1f2333439/number/23.png",
     "birthDate": "1997-12-30",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 1,
      "starts": 232,
@@ -954,7 +954,7 @@
     "legacyId": 8680,
     "numberArtSrc": "https://photos.motogp.com/riders/c/9/c97f409f-091b-4bb0-84a1-2a5524691eac/number/79_Ai_Ogura.png",
     "birthDate": "2001-01-26",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 1,
      "starts": 148,
@@ -1007,7 +1007,7 @@
     "legacyId": 8146,
     "numberArtSrc": "https://photos.motogp.com/riders/1/1/11ecf4dc-15ad-4370-8297-5d07e5affa92/number/89.png",
     "birthDate": "1998-01-29",
-    "profileFetched": "2026-12-04",
+    "profileFetched": "2026-12-18",
     "career": {
      "titles": 2,
      "starts": 200,
