@@ -3,7 +3,7 @@ import { t, fmtDate } from "../i18n.js";
 import { CLASSES, normalizeName } from "../scoring.js";
 import { esc, empty } from "../ui.js";
 import { renderPicker } from "./picker.js";
-import { isPublished } from "../entrylist.js";
+import { hasRiders } from "../entrylist.js";
 import { isConfigured } from "../remote.js";
 
 export const emptyClassDraft = () => ({ top5: ["", "", "", "", ""], backup: "", bowling: "", backupActivated: null });
@@ -134,7 +134,7 @@ function predictBody(ctx) {
   // Öppet: tipsväljaren med förarna från startlistan.
   if (closes == null || now < closes) {
     if (!st.results || !st.pk) return empty("…");
-    if (!isPublished(st.results)) return `<section class="card">${head}<p>${t("predictWaitList", { year: e.season })}</p></section>`;
+    if (!hasRiders(st.results)) return `<section class="card">${head}<p>${t("predictWaitList", { year: e.season })}</p></section>`;
     return pending + renderPicker({
       pk: st.pk,
       results: st.results,

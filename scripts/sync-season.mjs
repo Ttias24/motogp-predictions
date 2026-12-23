@@ -1,6 +1,6 @@
 // Skickar den automatiska tipsperioden till databasen.
 //
-//   Öppnar: när startlistan fick förare i alla tre klasserna (entryList.firstPublished i results-<år>.json).
+//   Öppnar: när startlistan blev tillräckligt full (entryList.firstPublished i results-<år>.json).
 //   Stänger: 23:59 svensk tid dagen före årets första tävlingshelg (första rundans startdatum).
 //
 // Databasen ändrar bara datum som står på "automatiskt" – ett datum som admin ändrat för hand

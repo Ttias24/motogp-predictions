@@ -13,6 +13,8 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { teamColor, teamKey } from "./team-colors.mjs";
 import { localizeImages, removeUnusedImages } from "./assets.mjs";
+import { computeStandings } from "../js/scoring.js";
+import { DEFAULT_SEATS, isFullEnough } from "../js/entrylist.js";
 
 const API_ROOT = "https://api.motogp.pulselive.com/motogp/v1";
 const API = `${API_ROOT}/results`;
@@ -284,13 +286,16 @@ async function fetchEntryList(year, riders, previousList, teams, previousTeams) 
       teams[cls] = previousTeams?.[cls] ?? teams[cls];
     } else list[cls] = keys;
   }
-  // Publicerad först när alla klasser har förare: tipsen kräver alla tre.
-  const complete = (l) => CLASSES.every((c) => l?.[c]?.length > 0);
-  list.published = complete(list);
+  // Antal platser per klass = antalet ordinarie förare förra året.
+  const lastYear = (await readSeason(year - 1))?.entryList;
+  list.seats = Object.fromEntries(CLASSES.map((c) => [c, lastYear?.[c]?.length || DEFAULT_SEATS[c]]));
+  // Publicerad när bara några få platser är tomma (MAX_OPEN_SEATS). Ligger sedan fast, så att
+  // en förare som försvinner inte stänger en tipsperiod som redan har öppnat.
+  list.published = Boolean(previousList?.published) || isFullEnough(list);
   const same = previousList && CLASSES.every((c) => JSON.stringify(previousList[c] ?? []) === JSON.stringify(list[c]));
   list.changed = same ? previousList.changed : new Date().toISOString().slice(0, 10);
-  // Första gången listan sågs komplett – då öppnar tipsperioden (om den inte ändrats för hand).
-  list.firstPublished = list.published ? (complete(previousList) && previousList.firstPublished) || new Date().toISOString() : null;
+  // Första gången listan var tillräckligt full – då öppnar tipsperioden (om den inte ändrats för hand).
+  list.firstPublished = list.published ? (previousList?.published && previousList.firstPublished) || new Date().toISOString() : null;
   console.log(`  Startlista ${year}: ${CLASSES.map((c) => `${c} ${list[c].length}`).join(", ")}${same ? "" : " (ändrad)"}`);
   return list;
 }
@@ -312,6 +317,15 @@ function applyTeamColors(riders, teams) {
   }
 }
 
+/** Sparad resultatfil för ett år, eller null. */
+async function readSeason(year) {
+  try {
+    return JSON.parse(await readFile(join(ROOT, "data", `results-${year}.json`), "utf8"));
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Förarnas placering förra säsongen (och i vilken klass), för förarkorten i tipsväljaren.
  * Hämtas ur förra årets resultatfil, annars ur förarens statistik hos MotoGP. Har föraren
@@ -319,17 +333,16 @@ function applyTeamColors(riders, teams) {
  */
 async function addPreviousSeason(year, riders, entryList) {
   const prevYear = year - 1;
-  const prevFile = join(ROOT, "data", `results-${prevYear}.json`);
   let fromFile = null;
-  if (existsSync(prevFile)) {
-    try {
-      const prev = JSON.parse(await readFile(prevFile, "utf8"));
-      fromFile = new Map();
-      for (const cls of CLASSES)
-        for (const s of prev.standings?.[cls] ?? []) if (s.pos && !fromFile.has(s.rider)) fromFile.set(s.rider, { cls, pos: s.pos });
-    } catch {
-      fromFile = null;
+  const prev = await readSeason(prevYear);
+  if (prev) {
+    fromFile = new Map();
+    for (const cls of CLASSES) {
+      // Saknas den officiella ställningen räknas den ut från resultaten.
+      const table = prev.standings?.[cls]?.length ? prev.standings[cls] : computeStandings(prev, cls);
+      for (const s of table) if (s.pos && !fromFile.has(s.rider)) fromFile.set(s.rider, { cls, pos: s.pos });
     }
+    if (!fromFile.size) fromFile = null;
   }
   const todo = [];
   for (const cls of CLASSES)

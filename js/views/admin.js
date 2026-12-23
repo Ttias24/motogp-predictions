@@ -6,7 +6,7 @@ import { esc, empty } from "../ui.js";
 import { isConfigured } from "../remote.js";
 import { classForm, riderDatalists, roundOptionsFor } from "./edit.js";
 import { errorText } from "./predict.js";
-import { autoWindow, isPublished, offList, entryRiderMap } from "../entrylist.js";
+import { autoWindow, hasRiders, isPublished, offList, entryRiderMap, ridersNeeded } from "../entrylist.js";
 
 const pad = (n) => String(n).padStart(2, "0");
 /** ISO-tid → värde för <input type="datetime-local"> (lokal tid). */
@@ -159,13 +159,20 @@ export function renderAdmin(ctx) {
 
   return `${seasonCard}${playersCard}${editCard}
     <p class="muted small"><a href="#/edit">${t("adminFileEditor")}</a></p>
-    ${riderDatalists(isPublished(st.yearResults) ? { ...ctx, riderSuggestions: entryRiderMap(st.yearResults) } : ctx)}`;
+    ${riderDatalists(hasRiders(st.yearResults) ? { ...ctx, riderSuggestions: entryRiderMap(st.yearResults) } : ctx)}`;
 }
 
 /** Startlistans status för året. */
 function entryStatus(year, results) {
   const el = results?.entryList;
-  const n = { a: el?.MotoGP?.length ?? 0, b: el?.Moto2?.length ?? 0, c: el?.Moto3?.length ?? 0 };
+  const n = {
+    a: el?.MotoGP?.length ?? 0,
+    b: el?.Moto2?.length ?? 0,
+    c: el?.Moto3?.length ?? 0,
+    x: ridersNeeded(el, "MotoGP"),
+    y: ridersNeeded(el, "Moto2"),
+    z: ridersNeeded(el, "Moto3"),
+  };
   const body = isPublished(results)
     ? t("adminEntryPublished", { date: fmtDate(el.firstPublished ?? el.changed, { day: "numeric", month: "long" }), ...n })
     : t(n.a + n.b + n.c ? "adminEntryPartial" : "adminEntryMissing", n);
