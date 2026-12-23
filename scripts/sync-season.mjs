@@ -1,10 +1,10 @@
 // Skickar den automatiska tipsperioden till databasen.
 //
-//   Öppnar: när MotoGP publicerade startlistan (entryList.firstPublished i results-<år>.json).
+//   Öppnar: när startlistan fick förare i alla tre klasserna (entryList.firstPublished i results-<år>.json).
 //   Stänger: 23:59 svensk tid dagen före årets första tävlingshelg (första rundans startdatum).
 //
 // Databasen ändrar bara datum som står på "automatiskt" – ett datum som admin ändrat för hand
-// lämnas orört. Säsongen skapas i databasen första gången något datum är känt.
+// lämnas orört. Är ett datum inte känt än skickas det som tomt (perioden är då inte öppen).
 // Körs av GitHub-jobbet med hemligheten SUPABASE_SYNC_KEY.
 //
 //   node scripts/sync-season.mjs            (kräver miljövariabeln SUPABASE_SYNC_KEY)
@@ -66,10 +66,6 @@ async function main() {
       continue;
     }
     const { opens, closes } = autoWindow(JSON.parse(await readFile(file, "utf8")));
-    if (!opens && !closes) {
-      console.log(`${year}: varken startlista eller kalender publicerad – inget att synka.`);
-      continue;
-    }
     console.log(`${year}: öppnar ${opens ?? "(okänt)"}, stänger ${closes ?? "(okänt)"}`);
     if (DRY) continue;
     const res = await fetch(`${URL}/rest/v1/rpc/sync_season`, {

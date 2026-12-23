@@ -278,13 +278,19 @@ async function fetchEntryList(year, riders, previousList, teams, previousTeams) 
         if (!keys.includes(key)) keys.push(key);
       }
     }
-    list[cls] = keys;
-    if (keys.length) list.published = true;
+    // En klass som redan haft förare töms aldrig (t.ex. vid ett tillfälligt fel hos MotoGP).
+    if (!keys.length && previousList?.[cls]?.length) {
+      list[cls] = previousList[cls];
+      teams[cls] = previousTeams?.[cls] ?? teams[cls];
+    } else list[cls] = keys;
   }
+  // Publicerad först när alla klasser har förare: tipsen kräver alla tre.
+  const complete = (l) => CLASSES.every((c) => l?.[c]?.length > 0);
+  list.published = complete(list);
   const same = previousList && CLASSES.every((c) => JSON.stringify(previousList[c] ?? []) === JSON.stringify(list[c]));
   list.changed = same ? previousList.changed : new Date().toISOString().slice(0, 10);
-  // Första gången listan sågs publicerad – då öppnar tipsperioden (om den inte ändrats för hand).
-  list.firstPublished = previousList?.firstPublished ?? (list.published ? new Date().toISOString() : null);
+  // Första gången listan sågs komplett – då öppnar tipsperioden (om den inte ändrats för hand).
+  list.firstPublished = list.published ? (complete(previousList) && previousList.firstPublished) || new Date().toISOString() : null;
   console.log(`  Startlista ${year}: ${CLASSES.map((c) => `${c} ${list[c].length}`).join(", ")}${same ? "" : " (ändrad)"}`);
   return list;
 }

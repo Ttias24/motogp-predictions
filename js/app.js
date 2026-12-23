@@ -435,7 +435,7 @@ async function submitPicker() {
   render();
   try {
     const entry = await remote.saveMyPicks(p.token, picksFromSlots(p.pk.slots, p.results), p.name);
-    setPredictEntry(entry, { msg: t("predictSavedOk"), msgType: "ok" });
+    setPredictEntry(entry, { msg: t("predictSavedOk"), msgType: "ok", justSaved: true });
     if (state.dbSeason && entry.season === state.year) await refreshDbSeason();
   } catch (err) {
     p.busy = false;
@@ -443,7 +443,7 @@ async function submitPicker() {
     p.msgType = "error";
   }
   render();
-  document.querySelector(".pk-submit, .pk-review-wrap")?.scrollIntoView({ behavior: "smooth", block: "end" });
+  (document.querySelector(".my-link.saved") ?? document.querySelector(".pk-submit, .pk-review-wrap"))?.scrollIntoView({ behavior: "smooth", block: "end" });
 }
 
 initPicker({
@@ -642,7 +642,7 @@ document.addEventListener("click", async (e) => {
       render();
       try {
         const entry = await remote.saveMyPicks(p.token, cleanDraft(p.draft), p.name);
-        setPredictEntry(entry, { msg: t("predictSavedOk"), msgType: "ok" });
+        setPredictEntry(entry, { msg: t("predictSavedOk"), msgType: "ok", justSaved: true });
         if (state.dbSeason && entry.season === state.year) await refreshDbSeason();
       } catch (err) {
         p.busy = false;

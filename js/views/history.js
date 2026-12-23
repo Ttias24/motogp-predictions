@@ -53,7 +53,7 @@ export function seasonNotStarted(ctx) {
     const done = players.filter((p) => p.submitted).length;
     return `<section class="card">
       <h2>${t("seasonNotStarted", { year: ctx.year })}</h2>
-      ${notOpenYet ? `<p>${t("predictWaitList", { year: ctx.year })}</p>` : open ? `<p>${w.closesAt ? t("windowOpen", { year: ctx.year, date: fmtDate(w.closesAt, { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) }) : t("windowOpenNoDeadline", { year: ctx.year })}</p>` : `<p>${t("waitingForRace")}</p>`}
+      ${notOpenYet ? `<p>${w.opensAt ? t("predictOpensAt", { date: fmtDate(w.opensAt, { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) }) : t("predictWaitList", { year: ctx.year })}</p>` : open ? `<p>${w.closesAt ? t("windowOpen", { year: ctx.year, date: fmtDate(w.closesAt, { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) }) : t("windowOpenNoDeadline", { year: ctx.year })}</p>` : `<p>${t("waitingForRace")}</p>`}
       ${
         players.length
           ? `<p class="muted">${t("windowCount", { n: done, m: players.length })}</p>

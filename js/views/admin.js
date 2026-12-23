@@ -165,14 +165,10 @@ export function renderAdmin(ctx) {
 /** Startlistans status för året. */
 function entryStatus(year, results) {
   const el = results?.entryList;
+  const n = { a: el?.MotoGP?.length ?? 0, b: el?.Moto2?.length ?? 0, c: el?.Moto3?.length ?? 0 };
   const body = isPublished(results)
-    ? t("adminEntryPublished", {
-        date: fmtDate(el.firstPublished ?? el.changed, { day: "numeric", month: "long" }),
-        a: el.MotoGP?.length ?? 0,
-        b: el.Moto2?.length ?? 0,
-        c: el.Moto3?.length ?? 0,
-      })
-    : t("adminEntryMissing");
+    ? t("adminEntryPublished", { date: fmtDate(el.firstPublished ?? el.changed, { day: "numeric", month: "long" }), ...n })
+    : t(n.a + n.b + n.c ? "adminEntryPartial" : "adminEntryMissing", n);
   return `<p class="entry-status"><b>${t("adminEntryList", { year })}:</b> ${body}</p>`;
 }
 

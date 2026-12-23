@@ -95,13 +95,21 @@ export function renderPredict(ctx) {
   if (!st?.entry || !st.token) return body;
   // Länken som tar spelaren tillbaka hit från en annan enhet.
   const url = `${location.origin}${location.pathname}#/tippa/${st.token}`;
+  const linkRow = (btn) => `<div class="edit-actions">
+        <input type="text" readonly class="inline-input link-out wide" value="${esc(url)}" aria-label="${esc(t("joinYourLink"))}">
+        <button type="button" class="btn ${btn}" data-action="copy-text" data-text="${esc(url)}">${t("copy")}</button>
+      </div>`;
+  // Precis efter inlämning: visa länken öppet, så att ingen missar att spara den.
+  if (st.justSaved)
+    return `${body}<section class="card my-link saved">
+      <h2>${t("predictSaveLinkTitle")}</h2>
+      <p>${t("predictSaveLinkHelp")}</p>
+      ${linkRow("primary")}
+    </section>`;
   return `${body}<details class="card my-link">
       <summary>${t("predictOtherDevice")}</summary>
       <p class="muted small">${t("predictOtherDeviceHelp")}</p>
-      <div class="edit-actions">
-        <input type="text" readonly class="inline-input link-out wide" value="${esc(url)}" aria-label="${esc(t("joinYourLink"))}">
-        <button type="button" class="btn ghost" data-action="copy-text" data-text="${esc(url)}">${t("copy")}</button>
-      </div>
+      ${linkRow("ghost")}
     </details>`;
 }
 
