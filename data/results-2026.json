@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-23T10:21:54.409Z",
+ "updatedAt": "2026-12-23T10:26:17.485Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -17471,6 +17471,11 @@
    "8aef18e2-3cb9-4321-ba88-2eeac2b7a7f3",
    "b909706a-1f29-4f38-8a76-40b1fe651d9c"
   ],
+  "seats": {
+   "MotoGP": 22,
+   "Moto2": 28,
+   "Moto3": 26
+  },
   "changed": "2026-12-04",
   "firstPublished": "2026-11-22T20:02:55.129Z"
  },
