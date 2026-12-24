@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-23T10:24:40.881Z",
+ "updatedAt": "2026-12-24T20:40:44.445Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -1111,6 +1111,53 @@
     },
     "prevSeason": 2026,
     "numberArt": "assets/numbers/5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc-89.png"
+   },
+   "96edcb06-aa78-4976-9559-62186821e48e": {
+    "name": "Manuel Gonzalez",
+    "number": 18,
+    "country": "ES",
+    "team": "Liqui Moly Dynavolt Intact GP",
+    "teamColor": "#098cd7",
+    "teamTextColor": "#ffffff",
+    "legacyId": 8250,
+    "numberArtSrc": "https://photos.motogp.com/riders/2/f/2f3f4efc-d727-47e0-9808-7252bd880761/number/18_Manuel_Gonzalez.png",
+    "birthDate": "2002-08-04",
+    "profileFetched": "2026-12-24",
+    "career": {
+     "titles": 1,
+     "starts": 103,
+     "wins": 10,
+     "podiums": 26,
+     "poles": 10,
+     "fastestLaps": 9,
+     "sprintWins": 0,
+     "debut": 2021,
+     "titlesByClass": {
+      "Moto2": 1
+     },
+     "winsByClass": {
+      "Moto2": 10
+     },
+     "startsByClass": {
+      "Moto2": 103
+     },
+     "podiumsByClass": {
+      "Moto2": 26
+     },
+     "polesByClass": {
+      "Moto2": 10
+     },
+     "fastestLapsByClass": {
+      "Moto2": 9
+     }
+    },
+    "careerFetched": "2026-12-24",
+    "prev": {
+     "cls": "Moto2",
+     "pos": 1
+    },
+    "prevSeason": 2026,
+    "numberArt": "assets/numbers/96edcb06-aa78-4976-9559-62186821e48e-18_Manuel_Gonzalez.png"
    }
   },
   "Moto2": {},
@@ -1138,6 +1185,7 @@
    "41195f0f-9817-4a4d-913e-c1fbbb351d9b",
    "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a",
    "b6abeabd-e023-4537-b808-92844d2b6bd4",
+   "96edcb06-aa78-4976-9559-62186821e48e",
    "00db2312-15f2-4333-be5c-4bbff9d17aec",
    "244b6f51-ac33-40ee-876d-9401dc9d1346",
    "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc"
@@ -1149,7 +1197,7 @@
    "Moto2": 28,
    "Moto3": 26
   },
-  "changed": "2026-12-17",
+  "changed": "2026-12-24",
   "firstPublished": null
  },
  "teams": {
@@ -1284,6 +1332,7 @@
     "41195f0f-9817-4a4d-913e-c1fbbb351d9b": "red bull ktm factory racing",
     "5dfc20db-c3c4-4ecd-9c7c-f6cfd042031a": "red bull ktm tech3",
     "b6abeabd-e023-4537-b808-92844d2b6bd4": "red bull ktm tech3",
+    "96edcb06-aa78-4976-9559-62186821e48e": "superfile trackhouse motogp team",
     "00db2312-15f2-4333-be5c-4bbff9d17aec": "superfile trackhouse motogp team",
     "244b6f51-ac33-40ee-876d-9401dc9d1346": "yamaha factory racing team",
     "5b9af34e-da94-4ca2-9c4c-6be0fc8b1bbc": "yamaha factory racing team"
