@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-24T20:40:44.445Z",
+ "updatedAt": "2026-12-25T01:22:14.149Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -1116,7 +1116,7 @@
     "name": "Manuel Gonzalez",
     "number": 18,
     "country": "ES",
-    "team": "Liqui Moly Dynavolt Intact GP",
+    "team": "SuperFile Trackhouse MotoGP™ Team",
     "teamColor": "#098cd7",
     "teamTextColor": "#ffffff",
     "legacyId": 8250,
