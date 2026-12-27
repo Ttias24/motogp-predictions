@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-25T01:22:14.149Z",
+ "updatedAt": "2026-12-27T05:51:19.935Z",
  "source": "https://api.motogp.pulselive.com/motogp/v1/results",
  "classes": [
   "MotoGP",
@@ -60,7 +60,7 @@
       "Moto3": 2
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 9
@@ -114,7 +114,7 @@
       "Moto2": 1
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 2
@@ -169,7 +169,7 @@
       "Moto3": 5
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 18
@@ -219,7 +219,7 @@
       "Moto3": 4
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "Moto2",
      "pos": 4
@@ -277,7 +277,7 @@
       "Moto3": 1
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 4
@@ -329,7 +329,7 @@
       "Moto2": 3
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 15
@@ -384,7 +384,7 @@
       "Moto2": 1
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 14
@@ -441,7 +441,7 @@
       "125cc": 5
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 17
@@ -493,7 +493,7 @@
       "Moto3": 6
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "Moto2",
      "pos": 5
@@ -538,7 +538,7 @@
       "Moto3": 2
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": null,
     "prevSeason": 2026,
     "numberArt": null
@@ -584,7 +584,7 @@
       "Moto2": 6
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 11
@@ -621,7 +621,7 @@
      "polesByClass": {},
      "fastestLapsByClass": {}
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 22
@@ -673,7 +673,7 @@
       "Moto3": 6
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "Moto2",
      "pos": 2
@@ -726,7 +726,7 @@
       "Moto3": 3
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 6
@@ -784,7 +784,7 @@
       "Moto3": 7
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 8
@@ -834,7 +834,7 @@
       "Moto2": 5
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 13
@@ -879,7 +879,7 @@
       "Moto2": 2
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "Moto2",
      "pos": 6
@@ -934,7 +934,7 @@
       "Moto3": 1
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 7
@@ -990,7 +990,7 @@
       "Moto3": 3
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 10
@@ -1046,7 +1046,7 @@
       "Moto3": 2
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 5
@@ -1104,7 +1104,7 @@
       "Moto3": 5
      }
     },
-    "careerFetched": "2026-12-23",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "MotoGP",
      "pos": 3
@@ -1151,7 +1151,7 @@
       "Moto2": 9
      }
     },
-    "careerFetched": "2026-12-24",
+    "careerFetched": "2026-12-27",
     "prev": {
      "cls": "Moto2",
      "pos": 1
